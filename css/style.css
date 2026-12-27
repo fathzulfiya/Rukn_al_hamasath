@@ -1923,3 +1923,6 @@ html.cart-open {
   min-width: 40px;
   min-height: 40px;
 }
+.transperent{
+  color: transparent;
+}
