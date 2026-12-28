@@ -1,5 +1,5 @@
 # ---------------------------------------------------------------
-# venture-hive.com - Stable .htaccess
+# hamasatmobileshop.com - Stable .htaccess
 # ---------------------------------------------------------------
 
 # Enable rewrite engine
@@ -8,9 +8,9 @@
   RewriteBase /
 
   # Redirect to HTTPS + WWW
-  RewriteCond %{HTTP_HOST} !^www\.venture-hive\.com$ [NC,OR]
+  RewriteCond %{HTTP_HOST} !^www\.hamasatmobileshop\.com$ [NC,OR]
   RewriteCond %{HTTPS} off
-  RewriteRule ^ https://www.venture-hive.com%{REQUEST_URI} [L,R=301]
+  RewriteRule ^ https://www.hamasatmobileshop.com%{REQUEST_URI} [L,R=301]
 
   # ---------------------------------------------------------------
   # Remove .html from URLs
