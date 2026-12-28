@@ -5,6 +5,7 @@
   <!-- Required meta tags -->
   <head>
   <meta charset="utf-8">
+  <base href="/">
   <meta name="robots" content="index, follow">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -650,6 +651,16 @@ cartOverlay.addEventListener("click", closeCart);
 
 setLang("en");
 </script>
-
+<!-- .hmlt remove -->
+ <script type="text/javascript">
+  document.addEventListener('DOMContentLoaded', function() {
+    // Check if the current URL ends with .html
+    if (location.pathname.endsWith('.html')) {
+      // Remove the .html extension without reloading the page
+      history.replaceState(null, '', location.pathname.replace(/\.html$/, ''));
+    }
+  });
+</script>
+ <!--  -->
 </body>
 </html>

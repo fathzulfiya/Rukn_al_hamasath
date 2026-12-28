@@ -513,6 +513,17 @@
       }
     }
   </script>
+  <!-- .hmlt remove -->
+ <script type="text/javascript">
+  document.addEventListener('DOMContentLoaded', function() {
+    // Check if the current URL ends with .html
+    if (location.pathname.endsWith('.html')) {
+      // Remove the .html extension without reloading the page
+      history.replaceState(null, '', location.pathname.replace(/\.html$/, ''));
+    }
+  });
+</script>
+ <!--  -->
 </body>
 
 </html>
