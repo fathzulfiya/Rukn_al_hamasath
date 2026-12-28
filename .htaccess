@@ -11,7 +11,10 @@
   RewriteCond %{HTTP_HOST} !^www\.hamasatmobileshop\.com$ [NC,OR]
   RewriteCond %{HTTPS} off
   RewriteRule ^ https://www.hamasatmobileshop.com%{REQUEST_URI} [L,R=301]
-
+ # ---------------------------------------------------------------
+   # Home page: /index and /index.html always go to /
+  RewriteCond %{THE_REQUEST} \s/index(\.html)?[\s?] [NC]
+  RewriteRule ^ / [R=301,L]
   # ---------------------------------------------------------------
   # Remove .html from URLs
   # ---------------------------------------------------------------
